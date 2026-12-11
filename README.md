@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Logo_nexora.jpeg" alt="Logo NEXORA L2 S.A.S." width="180">
+  <img src="Logo nexora.jpeg" alt="Logo NEXORA L2 S.A.S." width="180">
 </p>
 # 🐾 Huellas Match — NEXORA L2 S.A.S.
 
