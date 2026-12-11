@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="logo_nexora.jpeg" alt="Logo NEXORA L2 S.A.S." width="180">
+</p>
 # 🐾 Huellas Match — NEXORA L2 S.A.S.
 
 Solución tecnológica orientada a facilitar, centralizar y organizar los procesos de adopción responsable de animales, conectando fundaciones protectoras y posibles adoptantes mediante perfiles y criterios de compatibilidad.
